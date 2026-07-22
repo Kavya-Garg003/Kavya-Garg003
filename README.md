@@ -1,7 +1,7 @@
 # Kavya Garg
 
 B.Tech CSE · AI/ML · RV University, Bengaluru (2023–2027)  
-Minor in Fintech · CGPA 8.82 · IEEE Published
+Minor in Fintech · CGPA 8.9 · IEEE Published
 
 ---
 
